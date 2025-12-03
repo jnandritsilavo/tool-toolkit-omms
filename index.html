@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>World Scout Brand Toolkit</title>
+    <meta
+      name="description"
+      content="Toolkit complet de la marque World Scout 2024 - Couleurs, combinaisons, accessibilité et exports"
+    />
+    <meta name="author" content="Jean Narivelo" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="header-content">
+        <div class="brand-badge">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+          </svg>
+          World Scout Brand 2024 - Tily eto Madagasikara
+        </div>
+        <h1>Scout Brand Toolkit</h1>
+        <p class="tagline">Ready for Life — Prêts pour la Vie</p>
+        <div class="tagline-translations">
+          <span>🇬🇧 Ready for Life</span>
+          <span>🇫🇷 Prêts pour la Vie</span>
+          <span>🇪🇸 Listos para la Vida</span>
+          <span>🇸🇦 جاهزون للحياة</span>
+          <span>🇵🇹 Prontos para a Vida</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="nav-tabs">
+      <div class="nav-tabs-inner">
+        <button class="nav-tab active" data-section="colors">
+          🎨 Couleurs
+        </button>
+        <button class="nav-tab" data-section="combos">🔀 Combinaisons</button>
+        <button class="nav-tab" data-section="accessibility">
+          ♿ Accessibilité
+        </button>
+        <button class="nav-tab" data-section="export">📤 Export</button>
+        <button class="nav-tab" data-section="brand">ℹ️ À propos</button>
+      </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Colors Section -->
+      <section id="colors" class="section active">
+        <div class="section-header">
+          <h2>Palette de Couleurs Officielle</h2>
+          <p>
+            Les couleurs World Scout reflètent les éléments naturels : océans,
+            forêts, déserts et flore. La palette 2024 inclut des couleurs
+            primaires, secondaires et une palette étendue.
+          </p>
+        </div>
+
+        <div class="color-categories">
+          <button class="category-btn active" data-filter="all">Toutes</button>
+          <button class="category-btn" data-filter="primary">Primaires</button>
+          <button class="category-btn" data-filter="nature">Nature</button>
+          <button class="category-btn" data-filter="warm">Chaleureuses</button>
+          <button class="category-btn" data-filter="cool">Fraîches</button>
+          <button class="category-btn" data-filter="earth">Terre</button>
+          <button class="category-btn" data-filter="sky">Ciel</button>
+        </div>
+
+        <div class="color-grid" id="colorGrid"></div>
+      </section>
+
+      <!-- Combinations Section -->
+      <section id="combos" class="section">
+        <div class="section-header">
+          <h2>Générateur de Combinaisons</h2>
+          <p>
+            Créez des combinaisons harmonieuses conformes aux directives de la
+            marque Scout. Les couleurs peuvent être utilisées en combinaison
+            tout en respectant les normes d'accessibilité.
+          </p>
+        </div>
+
+        <div class="combo-section">
+          <button class="generate-btn" id="generateBtn">
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path d="M23 4v6h-6M1 20v-6h6" />
+              <path
+                d="M3.51 9a9 9 0 0114.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0020.49 15"
+              />
+            </svg>
+            Générer une combinaison aléatoire
+          </button>
+
+          <div class="combo-preview" id="comboPreview"></div>
+        </div>
+
+        <h3 style="margin-bottom: 1rem">
+          Combinaisons Prédéfinies Officielles
+        </h3>
+        <p style="color: #666; margin-bottom: 1rem">
+          Ces combinaisons sont recommandées par les directives de la marque
+          World Scout 2024.
+        </p>
+        <div class="preset-combos" id="presetCombos"></div>
+      </section>
+
+      <!-- Accessibility Section -->
+      <section id="accessibility" class="section">
+        <div class="section-header">
+          <h2>Vérificateur d'Accessibilité</h2>
+          <p>
+            Testez le contraste de vos combinaisons selon les normes WCAG 2.1.
+            Les couleurs World Scout sont conçues pour respecter les standards
+            internationaux d'accessibilité web.
+          </p>
+        </div>
+
+        <div class="a11y-tool">
+          <div class="a11y-picker">
+            <div class="picker-group">
+              <label>Couleur de fond</label>
+              <div class="picker-options" id="bgPicker"></div>
+            </div>
+            <div class="picker-group">
+              <label>Couleur de texte</label>
+              <div class="picker-options" id="textPicker"></div>
+            </div>
+          </div>
+
+          <div class="a11y-result" id="a11yResult">
+            <div class="a11y-preview" id="a11yPreview">
+              <h3>Ready for Life</h3>
+              <p>Exemple de texte pour tester la lisibilité</p>
+            </div>
+            <div class="a11y-scores" id="a11yScores"></div>
+          </div>
+        </div>
+
+        <div class="wcag-info">
+          <h3>Normes WCAG 2.1</h3>
+          <div class="wcag-grid">
+            <div class="wcag-card">
+              <h4>AA - Texte Normal</h4>
+              <p>
+                Ratio minimum de 4.5:1 requis pour le texte standard (moins de
+                18pt ou 14pt gras).
+              </p>
+            </div>
+            <div class="wcag-card">
+              <h4>AA - Grand Texte</h4>
+              <p>
+                Ratio minimum de 3:1 pour les grands textes (18pt+ ou 14pt+
+                gras).
+              </p>
+            </div>
+            <div class="wcag-card">
+              <h4>AAA - Texte Normal</h4>
+              <p>
+                Ratio minimum de 7:1 pour une conformité optimale sur texte
+                standard.
+              </p>
+            </div>
+            <div class="wcag-card">
+              <h4>AAA - Grand Texte</h4>
+              <p>
+                Ratio minimum de 4.5:1 pour une conformité optimale sur grands
+                textes.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Export Section -->
+      <section id="export" class="section">
+        <div class="section-header">
+          <h2>Exporter la Palette</h2>
+          <p>
+            Téléchargez la palette complète dans différents formats pour vos
+            projets de design et développement.
+          </p>
+        </div>
+
+        <div class="export-panel">
+          <div class="export-formats">
+            <button class="export-btn" data-format="css">
+              <h4>CSS Variables</h4>
+              <p>Variables CSS pour le web</p>
+            </button>
+            <button class="export-btn" data-format="scss">
+              <h4>SCSS</h4>
+              <p>Variables Sass/SCSS</p>
+            </button>
+            <button class="export-btn" data-format="tailwind">
+              <h4>Tailwind</h4>
+              <p>Configuration Tailwind CSS</p>
+            </button>
+            <button class="export-btn" data-format="json">
+              <h4>JSON</h4>
+              <p>Format JSON universel</p>
+            </button>
+            <button class="export-btn" data-format="ase">
+              <h4>Adobe ASE</h4>
+              <p>Pour Photoshop/Illustrator</p>
+            </button>
+            <button class="export-btn" data-format="figma">
+              <h4>Figma</h4>
+              <p>Styles pour Figma</p>
+            </button>
+            <button class="export-btn" data-format="swift">
+              <h4>Swift</h4>
+              <p>Pour iOS/macOS</p>
+            </button>
+            <button class="export-btn" data-format="kotlin">
+              <h4>Kotlin</h4>
+              <p>Pour Android</p>
+            </button>
+          </div>
+
+          <div class="code-preview" id="codePreview">
+            <button class="copy-code-btn" onclick="copyCode()">
+              📋 Copier
+            </button>
+            <pre><span class="comment">/* Sélectionnez un format ci-dessus */</span></pre>
+          </div>
+        </div>
+      </section>
+
+      <!-- Brand Info Section -->
+      <section id="brand" class="section">
+        <div class="section-header">
+          <h2>À Propos de la Marque</h2>
+          <p>
+            Informations sur l'identité visuelle World Scout 2024, approuvée par
+            le Comité Scout Mondial.
+          </p>
+        </div>
+
+        <div class="brand-info-grid">
+          <div class="info-card">
+            <div
+              class="info-card-icon"
+              style="
+                background: rgba(98, 37, 153, 0.1);
+                color: var(--scouting-purple);
+              "
+            >
+              ⚜️
+            </div>
+            <h3>Emblème Scout Mondial</h3>
+            <p>
+              Redessiné en 2024 pour la première fois depuis 55 ans. La fleur de
+              lys reste le compas qui incarne nos valeurs, les étoiles
+              symbolisent la vérité et la connaissance, le lien est ce qui nous
+              unit tous, et la corde circulaire en nœud plat central symbolise
+              l'unité de notre mouvement mondial.
+            </p>
+          </div>
+          <div class="info-card">
+            <div
+              class="info-card-icon"
+              style="
+                background: rgba(0, 148, 180, 0.1);
+                color: var(--ocean-blue);
+              "
+            >
+              🎨
+            </div>
+            <h3>Palette de Couleurs</h3>
+            <p>
+              Les couleurs reflètent les éléments naturels du monde : océans,
+              forêts, déserts et flore. "Scouting Purple" reste la couleur
+              héroïque, soutenue par une palette secondaire vibrante et flexible
+              qui est riche et brillante.
+            </p>
+          </div>
+          <div class="info-card">
+            <div
+              class="info-card-icon"
+              style="
+                background: rgba(36, 135, 55, 0.1);
+                color: var(--forest-green);
+              "
+            >
+              📝
+            </div>
+            <h3>Typographie</h3>
+            <p>
+              Police principale : <strong>Scouts GT Planar</strong> pour les
+              titres, pleine de détails originaux et de caractères distinctifs.
+              Police secondaire : <strong>Noto Sans</strong> (800+ langues) pour
+              le texte courant et les applications numériques.
+            </p>
+          </div>
+          <div class="info-card">
+            <div
+              class="info-card-icon"
+              style="background: rgba(255, 86, 85, 0.1); color: var(--fire-red)"
+            >
+              ✨
+            </div>
+            <h3>Éléments Graphiques</h3>
+            <p>
+              Formes inspirées de l'emblème Scout et des badges. Points de
+              couture évoquant les écussons, nœuds et foulards scouts. Ces
+              éléments secondaires aident à raconter l'histoire du scoutisme
+              mondial.
+            </p>
+          </div>
+          <div class="info-card">
+            <div
+              class="info-card-icon"
+              style="
+                background: rgba(255, 141, 255, 0.1);
+                color: var(--blossom-pink);
+              "
+            >
+              🌍
+            </div>
+            <h3>57 Millions de Scouts</h3>
+            <p>
+              La marque rafraîchie est inspirée par les idées et l'énergie d'une
+              communauté mondiale de plus de 57 millions de scouts et bénévoles,
+              prête à adopter une nouvelle Vision et Stratégie pour le
+              Scoutisme.
+            </p>
+          </div>
+          <div class="info-card">
+            <div
+              class="info-card-icon"
+              style="background: rgba(130, 230, 222, 0.1); color: #0a8a7a"
+            >
+              🎯
+            </div>
+            <h3>Mission</h3>
+            <p>
+              "Équiper les jeunes avec les compétences et les valeurs pour
+              façonner leur vie." — La marque vise à inspirer les scouts et les
+              organisations nationales à rejoindre cette aventure.
+            </p>
+          </div>
+        </div>
+
+        <div class="typo-preview">
+          <h3>Aperçu Typographique</h3>
+          <p style="color: #666; margin-bottom: 1.5rem">
+            Police utilisée : Noto Sans (police secondaire officielle World
+            Scout pour 800+ langues)
+          </p>
+
+          <div class="typo-sample" style="color: var(--scouting-purple)">
+            <h3>Ready for Life</h3>
+            <p style="font-size: 1.25rem">
+              Prêts pour la Vie — Listos para la Vida — جاهزون للحياة
+            </p>
+          </div>
+
+          <div class="typo-weights">
+            <div class="typo-weight">
+              <div class="label">Light (300)</div>
+              <p style="font-weight: 300; font-size: 1.25rem">
+                Scouts Aa Bb Cc
+              </p>
+            </div>
+            <div class="typo-weight">
+              <div class="label">Regular (400)</div>
+              <p style="font-weight: 400; font-size: 1.25rem">
+                Scouts Aa Bb Cc
+              </p>
+            </div>
+            <div class="typo-weight">
+              <div class="label">Medium (500)</div>
+              <p style="font-weight: 500; font-size: 1.25rem">
+                Scouts Aa Bb Cc
+              </p>
+            </div>
+            <div class="typo-weight">
+              <div class="label">SemiBold (600)</div>
+              <p style="font-weight: 600; font-size: 1.25rem">
+                Scouts Aa Bb Cc
+              </p>
+            </div>
+            <div class="typo-weight">
+              <div class="label">Bold (700)</div>
+              <p style="font-weight: 700; font-size: 1.25rem">
+                Scouts Aa Bb Cc
+              </p>
+            </div>
+            <div class="typo-weight">
+              <div class="label">ExtraBold (800)</div>
+              <p style="font-weight: 800; font-size: 1.25rem">
+                Scouts Aa Bb Cc
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="logo-section">
+          <h3>Utilisation du Logo</h3>
+          <p style="color: #666; margin-bottom: 1rem">
+            L'emblème Scout mondial peut être utilisé sur différents fonds selon
+            les directives officielles.
+          </p>
+          <div class="logo-grid">
+            <div
+              class="logo-example"
+              style="background: var(--scouting-purple)"
+            >
+              <svg viewBox="0 0 100 100" fill="white">
+                <path
+                  d="M50 10 L15 35 L50 60 L85 35 Z M50 65 L15 40 L15 70 L50 95 L85 70 L85 40 Z"
+                />
+              </svg>
+              <span style="color: white">Sur Scouting Purple</span>
+            </div>
+            <div
+              class="logo-example"
+              style="background: white; border: 1px solid #eee"
+            >
+              <svg viewBox="0 0 100 100" fill="#622599">
+                <path
+                  d="M50 10 L15 35 L50 60 L85 35 Z M50 65 L15 40 L15 70 L50 95 L85 70 L85 40 Z"
+                />
+              </svg>
+              <span style="color: var(--text-dark)">Sur Canvas White</span>
+            </div>
+            <div
+              class="logo-example"
+              style="background: var(--midnight-purple)"
+            >
+              <svg viewBox="0 0 100 100" fill="white">
+                <path
+                  d="M50 10 L15 35 L50 60 L85 35 Z M50 65 L15 40 L15 70 L50 95 L85 70 L85 40 Z"
+                />
+              </svg>
+              <span style="color: white">Sur Midnight Purple</span>
+            </div>
+            <div class="logo-example" style="background: var(--text-dark)">
+              <svg viewBox="0 0 100 100" fill="white">
+                <path
+                  d="M50 10 L15 35 L50 60 L85 35 Z M50 65 L15 40 L15 70 L50 95 L85 70 L85 40 Z"
+                />
+              </svg>
+              <span style="color: white">Sur fond sombre</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>Scout Brand Toolkit</h4>
+          <p>
+            Un outil interactif pour explorer et utiliser l'identité visuelle
+            World Scout 2024. Créé pour aider les designers, développeurs et
+            organisations scoutes.
+          </p>
+        </div>
+        <div class="footer-section">
+          <h4>Ressources Officielles</h4>
+          <a href="https://brand.scout.org" target="_blank">brand.scout.org</a>
+          <a href="https://scout.org" target="_blank">scout.org</a>
+          <a href="https://learn.scout.org" target="_blank">learn.scout.org</a>
+          <a href="https://treehouse.scout.org" target="_blank"
+            >treehouse.scout.org</a
+          >
+        </div>
+        <div class="footer-section">
+          <h4>À propos</h4>
+          <p>
+            La marque rafraîchie a été approuvée par le Comité Scout Mondial en
+            mai 2024, avec le financement de généreux BP Fellows via la
+            Fondation Scout Mondiale.
+          </p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>
+          © 2024 Jean Narivelo. Toolkit non officiel basé sur les directives
+          publiques World Scout.
+        </p>
+        <div class="credits">
+          <span>Créé avec ❤️ par</span>
+          <a href="https://github.com/jnandritsilavo" target="_blank"
+            >Jean Narivelo</a
+          >
+        </div>
+      </div>
+    </footer>
+    <!-- Toast -->
+    <div class="toast" id="toast">Copié !</div>
+    <!-- Modal -->
+    <div class="modal-overlay" id="modalOverlay">
+      <div class="modal" id="colorModal">
+        <div class="modal-header" style="position: relative">
+          <button class="modal-close" id="modalClose">×</button>
+          <div class="modal-color-preview" id="modalColorPreview"></div>
+        </div>
+        <div class="modal-body" id="modalBody"></div>
+      </div>
+    </div>
+    <script src="js/app.js"></script>
+  </body>
+</html>
