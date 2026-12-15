@@ -1,174 +1,156 @@
-# 🏕️ World Scout Brand Toolkit
+# World Scout Brand Toolkit
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-purple.svg)](https://opensource.org/licenses/MIT)
-[![World Scout](https://img.shields.io/badge/World%20Scout-Brand%202024-622599)](https://brand.scout.org)
+An interactive toolkit to explore and use the World Scout 2024 visual identity. It helps designers, developers and Scout organizations follow the global brand guidelines. It runs entirely in the browser, with no build step.
 
-Un toolkit interactif et complet pour explorer et utiliser l'identité visuelle **World Scout 2024**. Cet outil aide les designers, développeurs et organisations scoutes à respecter les directives de la marque mondiale.
+## Features
 
-![Scout Brand Toolkit Preview](https://img.shields.io/badge/Preview-Live%20Demo-0094b4)
+### Complete color palette
 
-## ✨ Fonctionnalités
+- 19 colors: primary, secondary and extended palette.
+- HEX, RGB, CMYK, HSL and Pantone values.
+- Categories: Primary, Nature, Warm, Cool, Earth and Sky.
+- One-click copy of every value.
 
-### 🎨 Palette de Couleurs Complète
-- **19 couleurs** incluant primaires, secondaires et palette étendue
-- Valeurs HEX, RGB, CMYK, HSL et Pantone
-- Catégories : Primaires, Nature, Chaleureuses, Fraîches, Terre, Ciel
-- Copie en un clic de toutes les valeurs
+### Combination generator
 
-### 🔀 Générateur de Combinaisons
-- **12 combinaisons prédéfinies** officiellement recommandées
-- Générateur aléatoire de palettes harmonieuses
-- Tags d'usage pour chaque combinaison (Logo, Camp, Événements, etc.)
+- 12 predefined combinations recommended by the guidelines.
+- Random generator of harmonious palettes.
+- Usage tags for each combination (logo, camp, events and so on).
 
-### ♿ Vérificateur d'Accessibilité
-- Test de contraste WCAG 2.1 en temps réel
-- Conformité AA et AAA (texte normal et grand texte)
-- Prévisualisation interactive
+### Accessibility checker
 
-### 📤 Export Multi-Format
-- **CSS Variables**
-- **SCSS/Sass**
-- **Tailwind CSS**
-- **JSON**
-- **Adobe ASE** (instructions)
-- **Figma Tokens**
-- **Swift** (iOS/macOS)
-- **Kotlin** (Android)
+- Real-time WCAG 2.1 contrast test.
+- AA and AAA conformance for normal and large text.
+- Interactive preview.
 
-### ℹ️ Ressources de Marque
-- Historique de l'emblème Scout mondial
-- Typographie (Scouts GT Planar + Noto Sans)
-- Guide d'utilisation du logo
-- Liens vers les ressources officielles
+### Multi-format export
 
-## 🚀 Utilisation
+- CSS variables
+- SCSS/Sass
+- Tailwind CSS
+- JSON
+- Adobe ASE (instructions)
+- Figma tokens
+- Swift (iOS and macOS)
+- Kotlin (Android)
 
-### Option 1 : Ouvrir directement
-Téléchargez `scout-brand-toolkit.html` et ouvrez-le dans votre navigateur.
+### Brand resources
 
-### Option 2 : Serveur local
+- History of the World Scout emblem.
+- Typography: Scouts GT Planar and Noto Sans.
+- Logo usage guide.
+- Links to the official resources.
+
+## Getting started
+
+Option 1: open the file directly. Download the repository and open `index.html` in your browser.
+
+Option 2: run a local server.
+
 ```bash
-# Avec Python
+# With Python
 python -m http.server 8000
 
-# Avec Node.js
+# With Node.js
 npx serve .
 
-# Avec PHP
+# With PHP
 php -S localhost:8000
 ```
 
-### Option 3 : Hébergement
-Déployez sur GitHub Pages, Netlify, Vercel ou tout autre hébergeur statique.
+Option 3: deploy to GitHub Pages, Netlify, Vercel or any static host.
 
-## 🎨 Palette de Couleurs
+## Repository contents
 
-### Couleurs Primaires
-| Nom | HEX | Usage |
-|-----|-----|-------|
-| Scouting Purple | `#622599` | Couleur héroïque principale |
-| Canvas White | `#ffffff` | Fonds et contrastes |
-| Midnight Purple | `#4d006e` | Accents et dégradés |
+```text
+index.html    Main page
+css/          Stylesheets
+js/           Application scripts
+LICENSE       MIT License
+```
 
-### Couleurs Secondaires - Nature
-| Nom | HEX | Inspiration |
-|-----|-----|-------------|
-| Ocean Blue | `#0094b4` | Océans |
-| River Blue | `#82e6de` | Rivières |
-| Forest Green | `#248737` | Forêts |
-| Leaf Green | `#9fed8f` | Feuillage |
+## Color palette
 
-### Couleurs Secondaires - Chaleureuses
-| Nom | HEX | Inspiration |
-|-----|-----|-------------|
-| Blossom Pink | `#ff8dff` | Flore |
+### Primary colors
+
+| Name | HEX | Usage |
+|---|---|---|
+| Scouting Purple | `#622599` | Main hero color |
+| Canvas White | `#ffffff` | Backgrounds and contrast |
+| Midnight Purple | `#4d006e` | Accents and gradients |
+
+### Secondary colors: nature
+
+| Name | HEX | Inspiration |
+|---|---|---|
+| Ocean Blue | `#0094b4` | Oceans |
+| River Blue | `#82e6de` | Rivers |
+| Forest Green | `#248737` | Forests |
+| Leaf Green | `#9fed8f` | Foliage |
+
+### Secondary colors: warm
+
+| Name | HEX | Inspiration |
+|---|---|---|
+| Blossom Pink | `#ff8dff` | Flora |
 | Fire Red | `#ff5655` | Passion |
-| Ember Orange | `#ffae80` | Feux de camp |
-| Sunrise Yellow | `#fcd116` | Lever de soleil |
+| Ember Orange | `#ffae80` | Campfires |
+| Sunrise Yellow | `#fcd116` | Sunrise |
 
-### Palette Étendue
-| Nom | HEX | Catégorie |
-|-----|-----|-----------|
-| Sand Beige | `#e8d5b7` | Terre |
-| Desert Gold | `#d4a84b` | Terre |
-| Clay Brown | `#8b5a2b` | Terre |
-| Mountain Gray | `#6b7280` | Terre |
-| Sky Blue | `#87ceeb` | Ciel |
-| Twilight Indigo | `#4b0082` | Ciel |
-| Dawn Coral | `#ff7f7f` | Ciel |
-| Dusk Lavender | `#b794f6` | Ciel |
+### Extended palette
 
-## 📱 Compatibilité
+| Name | HEX | Category |
+|---|---|---|
+| Sand Beige | `#e8d5b7` | Earth |
+| Desert Gold | `#d4a84b` | Earth |
+| Clay Brown | `#8b5a2b` | Earth |
+| Mountain Gray | `#6b7280` | Earth |
+| Sky Blue | `#87ceeb` | Sky |
+| Twilight Indigo | `#4b0082` | Sky |
+| Dawn Coral | `#ff7f7f` | Sky |
+| Dusk Lavender | `#b794f6` | Sky |
 
-- ✅ Chrome (recommandé)
-- ✅ Firefox
-- ✅ Safari
-- ✅ Edge
-- ✅ Mobile (responsive)
+## Browser support
 
-## 🛠️ Technologies
+Chrome (recommended), Firefox, Safari, Edge and mobile browsers (responsive layout).
 
-- HTML5 sémantique
-- CSS3 (Variables CSS, Grid, Flexbox)
-- JavaScript Vanilla (ES6+)
+## Built with
+
+- Semantic HTML5
+- CSS3 (CSS variables, Grid, Flexbox)
+- Vanilla JavaScript (ES6+)
 - Google Fonts (Noto Sans)
 
-## 📚 Ressources Officielles
+## Official resources
 
-- 🌐 [brand.scout.org](https://brand.scout.org) - Brand Centre officiel
-- 🌐 [scout.org](https://scout.org) - Site World Scout
-- 🌐 [learn.scout.org](https://learn.scout.org) - Plateforme d'apprentissage
-- 📄 [Brand Manual](https://issuu.com/worldscouting/docs/scout_brand_manual_professional_ver) - Manuel professionnel
+- Brand Centre: brand.scout.org
+- World Scout website: scout.org
+- Learning platform: learn.scout.org
 
-## 📖 Contexte
+## Background
 
-La marque World Scout a été rafraîchie en 2024, approuvée par le Comité Scout Mondial. Cette mise à jour comprend :
+The World Scout brand was refreshed in 2024 and approved by the World Scout Committee. The update includes a modern redesign of the World Scout emblem, a new tagline ("Ready for Life"), a wider and more vibrant color palette and a distinctive typeface (Scouts GT Planar). The colors reflect natural elements such as oceans, forests, deserts and flora, while keeping Scouting Purple as the hero color.
 
-- Un redesign moderne de l'emblème Scout mondial (premier depuis 55 ans)
-- Une nouvelle tagline : **"Ready for Life"** (Prêts pour la Vie)
-- Une palette de couleurs élargie et plus vibrante
-- Une typographie distinctive (Scouts GT Planar)
+## Contributing
 
-Les couleurs reflètent les éléments naturels du monde — océans, forêts, déserts et flore — tout en conservant le "Scouting Purple" comme couleur héroïque.
+Contributions are welcome.
 
-## 🤝 Contribution
+1. Fork the project.
+2. Create a branch: `git checkout -b feature/improvement`
+3. Commit your changes: `git commit -m "Add a feature"`
+4. Push the branch: `git push origin feature/improvement`
+5. Open a pull request.
 
-Les contributions sont les bienvenues ! N'hésitez pas à :
+## Disclaimer
 
-1. Fork le projet
-2. Créer une branche (`git checkout -b feature/amelioration`)
-3. Commit vos changements (`git commit -m 'Ajout de fonctionnalité'`)
-4. Push sur la branche (`git push origin feature/amelioration`)
-5. Ouvrir une Pull Request
+This toolkit is an unofficial project created for educational and practical purposes. It is based on the publicly available World Scout brand guidelines. For official use, consult brand.scout.org and obtain the resources directly from the World Organization of the Scout Movement (WOSM).
 
-## ⚠️ Avertissement
+## License
 
-Ce toolkit est un **projet non officiel** créé à des fins éducatives et pratiques. Il est basé sur les directives de marque publiquement disponibles de World Scout.
+Released under the MIT License. See [LICENSE](LICENSE).
 
-Pour une utilisation officielle, veuillez consulter [brand.scout.org](https://brand.scout.org) et obtenir les ressources directement auprès de l'Organisation Mondiale du Mouvement Scout (OMMS/WOSM).
+## Author
 
-## 📄 Licence
+Jean Narivelo ([@jnandritsilavo](https://github.com/jnandritsilavo))
 
-MIT License - voir le fichier [LICENSE](LICENSE) pour plus de détails.
-
----
-
-## 👤 Auteur
-
-**Jean Narivelo**
-
-- GitHub: [@jnandritsilavo](https://github.com/jnandritsilavo)
-
----
-
-<p align="center">
-  <strong>⚜️ Ready for Life — Prêts pour la Vie ⚜️</strong>
-</p>
-
-<p align="center">
-  <em>Fait avec ❤️ pour la communauté scoute mondiale</em>
-</p>
-
----
-
-© 2025 Jean Narivelo. Toolkit non officiel basé sur les directives publiques World Scout.
+Copyright 2025 Jean Narivelo. Unofficial toolkit based on the public World Scout guidelines.
